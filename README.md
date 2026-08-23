@@ -1,15 +1,15 @@
-# Mes Certification
-#### Ce Repositorie contient toutes mes certifications. Pour une meilleure présentation, veuillez lire ce README.
-## 1. Partie `Code`
-### 1.1 Partie codingame
-*[Codingame](https://www.codingame.com)* est une **plateforme en ligne** qui propose des **défis de programmation** pour apprendre et s’améliorer en codant. Elle permet aux développeurs de tous niveaux, des débutants aux experts, de résoudre des **problèmes variés dans différents langages de programmation**. La plateforme offre également des fonctionnalités sociales, comme des **compétitions** et des **classements**, pour stimuler l’engagement et la **collaboration** entre les participants. 
+# My Certifications
+#### This repository contains all my certifications. Please read this README for an overview.
+## 1. `Code` Section
+### 1.1 CodinGame Section
+*[CodinGame](https://www.codingame.com)* is an **online platform** offering **programming challenges** to help users learn and improve their coding skills. It enables developers of all levels—from beginners to experts—to solve **diverse problems across various programming languages**. The platform also features social elements, such as **competitions** and **leaderboards**, to foster engagement and **collaboration** among participants.
 
-Mes certifications codingame sont divisées en 2 parties :
-1. Les compétence (rapidité , collaboration, ...)
-2. Les languages (Python et JavaScript)
+My CodinGame certifications are divided into two categories:
+1. Skills (speed, collaboration, etc.)
+2. Languages ​​(Python and JavaScript)
 
-*[MON PROFIL CODINGAME](https://www.codingame.com/profile/33bbfbca3bfc53e6577de9eb889e68216898037)*
-### 1.2 Partie Mimo
-*[Mimo](https://mimo.org)* est une **plateforme d’apprentissage** en ligne qui permet d’apprendre à coder de manière ludique et interactive, que ce soit **sur ordinateur ou sur mobile**. Elle propose des cours pour débutants en **HTML**, **CSS**, **JavaScript**, **Python** et d’autres langages, avec une approche pratique où l’utilisateur écrit du code réel plutôt que de simplement regarder des vidéos. Mimo vise à rendre l’apprentissage de la programmation accessible et engageant, avec une communauté de plus de 25 millions d’apprenants dans le monde.
-Le 24/07/2026, j'ai terminé et obtenu les certifications des cours HTML, CSS, Python, JavaScript. Je suis le cours React.js en vue d'une autre certification.  
-*[MON PORTFOLIO MIMO](https://wsvzqi.mimo.run/index.html)*
+*[MY CODINGAME PROFILE](https://www.codingame.com/profile/33bbfbca3bfc53e6577de9eb889e68216898037)*
+### 1.2 Mimo Section
+*[Mimo](https://mimo.org)* is an **online learning platform** that makes learning to code fun and interactive, whether **on desktop or mobile**. It offers beginner-friendly courses in **HTML**, **CSS**, **JavaScript**, **Python**, and other languages, utilizing a hands-on approach where users write actual code rather than simply watching videos. Mimo aims to make learning to program accessible and engaging, supported by a global community of over 25 million learners.
+On July 24, 2026, I completed the courses and earned certifications in HTML, CSS, Python, and JavaScript. I am currently taking the React.js course with the goal of obtaining another certification.
+*[MY MIMO PORTFOLIO](https://wsvzqi.mimo.run/index.html)*
